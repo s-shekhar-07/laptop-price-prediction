@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-label="Pipeline: clean, split by laptop family, engineer features, compare and tune models, test once, explain, dashboard">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="690" rx="18" fill="#0b1220"/>
+<rect x="1" y="1" width="1198" height="688" rx="17" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+<rect x="395" y="24" width="12" height="12" rx="3" fill="#34d399"/><text x="415" y="35" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="500" fill="#d5deea">data / storage</text>
+<rect x="534" y="24" width="12" height="12" rx="3" fill="#38bdf8"/><text x="554" y="35" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="500" fill="#d5deea">deterministic</text>
+<rect x="666" y="24" width="12" height="12" rx="3" fill="#a78bfa"/><text x="686" y="35" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="500" fill="#d5deea">model involved</text>
+<rect x="340" y="60" width="520" height="48" rx="12" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.18"/>
+<text x="600" y="91" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#ffffff">laptopData.csv  ·  1,303 raw rows</text>
+<path d="M 600 110 L 600 136" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="30" y="138" width="1140" height="172" rx="16" fill="#38bdf8" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.25" stroke-dasharray="6 6"/>
+<text x="52" y="161" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13" font-weight="700" fill="#38bdf8">PREPARE</text>
+<rect x="52" y="172" width="353" height="120" rx="12" fill="#111b2e"/>
+<rect x="52" y="172" width="353" height="120" rx="12" fill="none" stroke="#34d399" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="60" y="188" width="4" height="88" rx="2" fill="#34d399"/>
+<circle cx="90" cy="202" r="14" fill="#34d399"/>
+<text x="90" y="208" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">1</text>
+<text x="112" y="209" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Clean</text>
+<text x="76" y="240" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">Blank rows, duplicates, units, impossible</text>
+<text x="76" y="261" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">values</text>
+<path d="M 406 232.0 L 422 232.0" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="423" y="172" width="353" height="120" rx="12" fill="#111b2e"/>
+<rect x="423" y="172" width="353" height="120" rx="12" fill="none" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="431" y="188" width="4" height="88" rx="2" fill="#38bdf8"/>
+<circle cx="461" cy="202" r="14" fill="#38bdf8"/>
+<text x="461" y="208" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">2</text>
+<text x="483" y="209" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Split</text>
+<text x="447" y="240" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">Whole laptop families go to train or test,</text>
+<text x="447" y="261" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">never both</text>
+<path d="M 778 232.0 L 794 232.0" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="795" y="172" width="353" height="120" rx="12" fill="#111b2e"/>
+<rect x="795" y="172" width="353" height="120" rx="12" fill="none" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="803" y="188" width="4" height="88" rx="2" fill="#38bdf8"/>
+<circle cx="833" cy="202" r="14" fill="#38bdf8"/>
+<text x="833" y="208" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">3</text>
+<text x="855" y="209" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Features</text>
+<text x="819" y="240" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">Fill gaps from training data, parse specs</text>
+<text x="819" y="261" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">into 20 features</text>
+<path d="M 600 312 L 600 338" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="340" y="340" width="520" height="48" rx="24" fill="#0f172a" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="600" y="371" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="17" font-weight="700" fill="#34d399">5-fold cross-validation by laptop family</text>
+<path d="M 600 390 L 600 416" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="30" y="418" width="1140" height="172" rx="16" fill="#a78bfa" fill-opacity="0.05" stroke="#a78bfa" stroke-opacity="0.25" stroke-dasharray="6 6"/>
+<text x="52" y="441" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13" font-weight="700" fill="#a78bfa">MODEL</text>
+<rect x="52" y="452" width="260" height="120" rx="12" fill="#111b2e"/>
+<rect x="52" y="452" width="260" height="120" rx="12" fill="none" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="60" y="468" width="4" height="88" rx="2" fill="#a78bfa"/>
+<circle cx="90" cy="482" r="14" fill="#a78bfa"/>
+<text x="90" y="488" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">4</text>
+<text x="112" y="489" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Compare</text>
+<text x="76" y="520" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">Baseline to neural network,</text>
+<text x="76" y="541" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">11 defaults</text>
+<path d="M 314 512.0 L 330 512.0" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="330" y="452" width="260" height="120" rx="12" fill="#111b2e"/>
+<rect x="330" y="452" width="260" height="120" rx="12" fill="none" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="338" y="468" width="4" height="88" rx="2" fill="#a78bfa"/>
+<circle cx="368" cy="482" r="14" fill="#a78bfa"/>
+<text x="368" y="488" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">5</text>
+<text x="390" y="489" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Tune</text>
+<text x="354" y="520" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">SVR, Random Forest, XGBoost</text>
+<text x="354" y="541" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">and their blend</text>
+<path d="M 592 512.0 L 608 512.0" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="609" y="452" width="260" height="120" rx="12" fill="#111b2e"/>
+<rect x="609" y="452" width="260" height="120" rx="12" fill="none" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="617" y="468" width="4" height="88" rx="2" fill="#38bdf8"/>
+<circle cx="647" cy="482" r="14" fill="#38bdf8"/>
+<text x="647" y="488" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">6</text>
+<text x="669" y="489" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Test once</text>
+<text x="633" y="520" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">232 laptops never used for</text>
+<text x="633" y="541" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">training or selection</text>
+<path d="M 870 512.0 L 886 512.0" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="888" y="452" width="260" height="120" rx="12" fill="#111b2e"/>
+<rect x="888" y="452" width="260" height="120" rx="12" fill="none" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+<rect x="896" y="468" width="4" height="88" rx="2" fill="#a78bfa"/>
+<circle cx="926" cy="482" r="14" fill="#a78bfa"/>
+<text x="926" y="488" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="15" font-weight="800" fill="#0b1220">7</text>
+<text x="948" y="489" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#ffffff">Explain</text>
+<text x="912" y="520" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">SHAP and permutation</text>
+<text x="912" y="541" text-anchor="start" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="400" fill="#d5deea">importance</text>
+<path d="M 600 592 L 600 618" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="247" y="620" width="705" height="48" rx="12" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.18"/>
+<text x="600" y="651" text-anchor="middle" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#ffffff">Dashboard   ·   predictions CSV   ·   metrics JSON   ·   figures</text>
+</svg>
