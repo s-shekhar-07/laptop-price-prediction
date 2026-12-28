@@ -1,0 +1,44 @@
+[client]
+toolbarMode = "viewer"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "'Anek Latin', sans-serif"
+headingFont = "'Anek Latin', sans-serif"
+baseFontSize = 16
+baseRadius = "0.375rem"
+headingFontWeights = [700, 650, 600]
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "Anek Latin"
+url = "app/static/anek-latin.woff2"
+weight = "100 800"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Anek Latin"
+url = "app/static/anek-latin-ext.woff2"
+weight = "100 800"
+style = "normal"
+unicodeRange = "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+
+[theme.light]
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf3f5"
+textColor = "#0f2a33"
+borderColor = "#d3dee2"
+
+[theme.dark]
+primaryColor = "#5ba4f2"
+backgroundColor = "#10242c"
+secondaryBackgroundColor = "#1a343e"
+textColor = "#eaf2f4"
+borderColor = "#31505b"
