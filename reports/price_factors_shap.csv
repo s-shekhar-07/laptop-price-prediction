@@ -1,0 +1,12 @@
+factor,mean_abs_shap
+Processor,0.2120749
+RAM,0.104689576
+Storage,0.0919122
+Graphics card,0.060505457
+Weight,0.060467955
+Laptop type,0.051654372
+Screen sharpness,0.0423062
+Brand,0.037710108
+Operating system,0.032564797
+Screen size,0.024814727
+Touch / IPS panel,0.015040669
