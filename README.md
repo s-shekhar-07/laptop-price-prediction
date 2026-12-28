@@ -16,6 +16,10 @@
 </p>
 
 <p align="center">
+  <a href="https://laptop-price-prediction-int234.streamlit.app"><img src="https://img.shields.io/badge/Open_the_live_dashboard-FFD23F?style=for-the-badge&logo=streamlit&logoColor=0F2A33" alt="Open the live dashboard"></a>
+</p>
+
+<p align="center">
   <a href="#-results">Results</a> · <a href="#-key-findings">Findings</a> · <a href="#-how-it-works">How it works</a> · <a href="#-quick-start">Quick start</a>
 </p>
 
@@ -131,7 +135,7 @@ python -m pytest
 | Market | Filter the listings and see prices by brand, RAM, processor generation and segment |
 | Model | See test results, the model comparison, price factors and weak spots |
 
-The dashboard has light and dark themes and works on a phone.
+Try it at [laptop-price-prediction-int234.streamlit.app](https://laptop-price-prediction-int234.streamlit.app). It has light and dark themes and works on a phone.
 
 <table>
   <tr>
